@@ -3,6 +3,9 @@ menu: nav
 permalink: /teaching/
 ---
 
+### 2027
+
+[Methodology of Semiotic Analysis (FLSE.00.252, 6 ECTS)](https://ois2.ut.ee/#/courses/FLSE.00.252/version/hv-2026-spring-fulltime-en/details). Spring semester 2027.
 
 ### 2026
 
